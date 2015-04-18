@@ -54,7 +54,7 @@ And running the pre-processor before feeding the code to **pycparser**.
 What do I do about ``__extension__``?
 -------------------------------------
 
-Similarly to ``__attribute__``, ``__extension__`` is GCC-specific and isn't supported by **pycparser**. However, it's also easily ignored by defining:
+Similarly to ``__attribute__``, ``__extension__`` is a compiler extension and isn't supported by **pycparser**. However, it's also easily ignored by defining:
 
 .. sourcecode:: c
   
