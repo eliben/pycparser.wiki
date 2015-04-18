@@ -43,7 +43,7 @@ Dedicated users should find it easy to extend **pycparser** to support any speci
 What do I do about ``__attribute__``?
 -------------------------------------
 
-``__attribute__`` is a GCC-specific extension. **pycparser** doesn't support GCC extensions. However, unless you really need to parse the attribute itself, you can just pre-process it away by defining:
+``__attribute__`` is a compiler extension, so it's not really supported by **pycparser**. However, unless you really need to parse the attribute itself, you can just pre-process it away by defining:
 
 .. sourcecode:: c
   
