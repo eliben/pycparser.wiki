@@ -20,7 +20,7 @@ Besides, parent links can be easily emulated. One simple way is to override the 
       """
       oldparent = self.current_parent
       self.current_parent = node
-      for c in node.children():
+      for c in node:
           self.visit(c)
       self.current_parent = oldparent
 
