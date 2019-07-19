@@ -58,7 +58,7 @@ Similarly to ``__attribute__``, ``__extension__`` is a compiler extension and is
 
 .. sourcecode:: c
   
-    #define __extension__(x)
+    #define __extension__
 
 And running the pre-processor before feeding the code to **pycparser**. Note that this doesn't mean **pycparser** will parse *actual* GCC extensions (different syntaxes that are not part of the C99 standard but are supported by GCC).
 
