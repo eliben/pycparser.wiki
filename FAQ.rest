@@ -45,7 +45,7 @@ What do I do about ``__attribute__``?
 
 ``__attribute__`` is a compiler extension, so it's not really supported by **pycparser**. However, unless you really need to parse the attribute itself, you can just pre-process it away by defining:
 
-.. sourcecode:: c
+.. code:: c
   
     #define __attribute__(x)
  
@@ -56,11 +56,22 @@ What do I do about ``__extension__``?
 
 Similarly to ``__attribute__``, ``__extension__`` is a compiler extension and isn't supported by **pycparser**. However, it's also easily ignored by defining:
 
-.. sourcecode:: c
+.. code:: c
   
     #define __extension__
 
 And running the pre-processor before feeding the code to **pycparser**. Note that this doesn't mean **pycparser** will parse *actual* GCC extensions (different syntaxes that are not part of the C99 standard but are supported by GCC).
+
+What do I do about ``__asm__``?
+-------------------------------------
+
+The __asm__ keyword might look more complex, since it can contain multiple lines of assembly, interleaved with variable names. But again, it ends up being a simple define:
+
+.. code:: c
+
+    #define __asm__(...)
+
+
 
 What about parsing C++?
 -----------------------
